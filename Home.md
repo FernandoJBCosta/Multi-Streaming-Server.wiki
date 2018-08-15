@@ -1,5 +1,5 @@
 
-## # ## How to install on a dedicated server
+How to install on a dedicated server
 Noxalus edited this page on Mar 11 · 9 revisions
 
 If you own your own dedicated server, you could install the multi streaming server directly on this server to make use of its bandwidth.
