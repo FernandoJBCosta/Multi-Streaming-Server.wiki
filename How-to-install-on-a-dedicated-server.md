@@ -12,7 +12,8 @@ Clone the project
 
 Clone the project's files wherever you want, I put mine in my home folder (~).
 
-git clone https://github.com/Noxalus/Multi-Streaming-Server.git
+git clone https://github.com/FernandoJBCosta/Multi-Streaming-Server.git
+
 cd Multi-Streaming-Server
 
 Create Nginx configuration file
